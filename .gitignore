@@ -1,0 +1,7 @@
+# the competition's data and the organizers' repository: download them yourself (see README.md)
+data/
+vendor/
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
