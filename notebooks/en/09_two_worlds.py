@@ -603,7 +603,8 @@ plt.show()
 # - **Physics brings what doesn't change; data, what can't be seen.** Conservation, the triangle and the discharge of each bottleneck also hold in
 #   months nobody saw. What reaches the road each day is not measured, and there a trained model reads the traces it leaves on the corridor.
 # - **When the cause is measured, calculation is enough.** A queue goes at the speed its bottleneck allows: the triangle and a discharge predict it with
-#   a typical error of 0.7 km/h, in new months too. You don't need a network for that.
+#   a typical error of 0.7 km/h in the months of `train`, and of 0.8 and 1.2 in March and April, which it had not seen. You don't need a
+#   network for that.
 # - **When the cause is hidden, the trained model wins.** Where the edge of a queue is depends on what arrives. The network, which sees the whole
 #   corridor, places it better than the calibrated twin.
 # - **A pattern that comes out of the data becomes knowledge when physics explains it.** The slow levels were numbers from a Gaussian mixture; with the

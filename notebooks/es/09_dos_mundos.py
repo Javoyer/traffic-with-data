@@ -616,7 +616,8 @@ plt.show()
 #   cuello valen también en meses que nadie vio. Lo que llega a la carretera cada día no se mide, y ahí un modelo
 #   entrenado lee las huellas que deja en el corredor.
 # - **Con la causa medida, basta el cálculo.** Una cola va a la velocidad que le deja su cuello: el triángulo y una
-#   descarga la predicen con un error típico de 0.7 km/h, también en meses nuevos. Para eso no hace falta una red.
+#   descarga la predicen con un error típico de 0.7 km/h en los meses de `train`, y de 0.8 y 1.2 en marzo y abril, que no
+#   había visto. Para eso no hace falta una red.
 # - **Con la causa oculta, gana el modelo entrenado.** Dónde está el borde de una cola depende de lo que llega. La red,
 #   que ve el corredor entero, lo sitúa mejor que el gemelo calibrado.
 # - **Un patrón que sale de los datos se vuelve conocimiento cuando la física lo explica.** Los niveles lentos eran
